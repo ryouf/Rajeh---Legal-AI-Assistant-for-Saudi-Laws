@@ -1,6 +1,4 @@
 # Rajeh – Saudi Legal AI Assistant  
-RAG + LLM Powered Legal Intelligence
-
 ## Project Overview
 **Rajeh** is an intelligent legal assistant specialized in Saudi law, built using **Retrieval-Augmented Generation (RAG)** and **Large Language Models (LLMs)**.  
 The system analyzes Saudi regulations and legal documents to provide **accurate answers with explicit legal references**.
